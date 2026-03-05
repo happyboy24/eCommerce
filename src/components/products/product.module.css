@@ -1,0 +1,36 @@
+/* theme colors */
+:root {
+  --theme-light: black;
+  --theme-dark: black;
+}
+
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  padding: 20px;
+  background-color: black;
+  justify-items: center;
+}
+
+.productCard {
+  background-color: #19748f;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 12px;
+  max-width: 240px;
+  text-align: center;
+}
+
+.productCard img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.description {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #333;
+}
